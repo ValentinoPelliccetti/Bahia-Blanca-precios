@@ -1,0 +1,27 @@
+{
+  "fecha_datos": "2026-11-30",
+  "generado_utc": "2026-11-30T23:41:57Z",
+  "fuente": "SEPA - Precios Claros (Secretaría de Comercio de la Nación), licencia CC BY 4.0",
+  "productos": 35302,
+  "productos_comparables": 5573,
+  "cadenas": {
+    "Carrefour": {
+      "productos": 8111,
+      "sucursales": 1
+    },
+    "Changomas": {
+      "productos": 28444,
+      "sucursales": 1
+    },
+    "VEA": {
+      "productos": 5779,
+      "sucursales": 2
+    }
+  },
+  "fecha_referencia_dia": null,
+  "fecha_referencia_semana": null,
+  "descartes_por_motivo": {
+    "sin_ean_valido": 370,
+    "precio_absurdo": 1
+  }
+}
