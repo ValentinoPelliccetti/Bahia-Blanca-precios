@@ -1,0 +1,132 @@
+[
+  {
+    "supermercado": "Carrefour",
+    "id_comercio": "10",
+    "id_bandera": "2",
+    "id_sucursal": "114",
+    "nombre": "Bahia Blanca I",
+    "direccion": "Brown 51",
+    "latitud": -38.72041,
+    "longitud": -62.267942
+  },
+  {
+    "supermercado": "Changomas",
+    "id_comercio": "11",
+    "id_bandera": "5",
+    "id_sucursal": "3602",
+    "nombre": "Bahía Blanca",
+    "direccion": "SARMIENTO 4114",
+    "latitud": -38.697583,
+    "longitud": -62.243096
+  },
+  {
+    "supermercado": "VEA",
+    "id_comercio": "9",
+    "id_bandera": "1",
+    "id_sucursal": "122",
+    "nombre": "Bahia Blanca SM 122",
+    "direccion": "Capitan Maetinez 1356",
+    "latitud": -38.7301,
+    "longitud": -62.2502
+  },
+  {
+    "supermercado": "VEA",
+    "id_comercio": "9",
+    "id_bandera": "1",
+    "id_sucursal": "127",
+    "nombre": "Bahia Blanca SM 127",
+    "direccion": "CASANOVA ELISEO 472",
+    "latitud": -38.7081,
+    "longitud": -62.2686
+  },
+  {
+    "supermercado": "COOPE",
+    "id_comercio": "13",
+    "id_bandera": "1",
+    "id_sucursal": "2",
+    "nombre": "Villa Mitre",
+    "direccion": "WASHINGTON 437",
+    "latitud": -38.728791630262535,
+    "longitud": -62.2442264146805
+  },
+  {
+    "supermercado": "COOPE",
+    "id_comercio": "13",
+    "id_bandera": "1",
+    "id_sucursal": "5",
+    "nombre": "Centro",
+    "direccion": "Belgrano 45",
+    "latitud": -38.71971751065668,
+    "longitud": -62.26284139881136
+  },
+  {
+    "supermercado": "COOPE",
+    "id_comercio": "13",
+    "id_bandera": "1",
+    "id_sucursal": "11",
+    "nombre": "Villa Rosas",
+    "direccion": "Perito Moreno 2132",
+    "latitud": -38.754831697437496,
+    "longitud": -62.265606122684574
+  },
+  {
+    "supermercado": "COOPE",
+    "id_comercio": "13",
+    "id_bandera": "1",
+    "id_sucursal": "24",
+    "nombre": "B° San Roque",
+    "direccion": "Vieytes 2139",
+    "latitud": -38.7022,
+    "longitud": -62.29160000000002
+  },
+  {
+    "supermercado": "COOPE",
+    "id_comercio": "13",
+    "id_bandera": "1",
+    "id_sucursal": "28",
+    "nombre": "Hiper Aguado",
+    "direccion": "Guatemala 533",
+    "latitud": -38.69972750987872,
+    "longitud": -62.275134404754624
+  },
+  {
+    "supermercado": "COOPE",
+    "id_comercio": "13",
+    "id_bandera": "1",
+    "id_sucursal": "32",
+    "nombre": "Rosendo López",
+    "direccion": "Rincón 3490",
+    "latitud": -38.73870376143402,
+    "longitud": -62.21698734722139
+  },
+  {
+    "supermercado": "COOPE",
+    "id_comercio": "13",
+    "id_bandera": "1",
+    "id_sucursal": "42",
+    "nombre": "Hiper Shopping",
+    "direccion": "Sarmiento 2153",
+    "latitud": -38.6986,
+    "longitud": -62.2441
+  },
+  {
+    "supermercado": "COOPE",
+    "id_comercio": "13",
+    "id_bandera": "1",
+    "id_sucursal": "54",
+    "nombre": "B° Patagonia",
+    "direccion": "14 de Julio 4099",
+    "latitud": -38.6987,
+    "longitud": -62.2114
+  },
+  {
+    "supermercado": "COOPE",
+    "id_comercio": "13",
+    "id_bandera": "1",
+    "id_sucursal": "147",
+    "nombre": "Undiano y Gral. Arias",
+    "direccion": "Undiano 1927",
+    "latitud": -38.740451875579524,
+    "longitud": -62.2814696983365
+  }
+]
