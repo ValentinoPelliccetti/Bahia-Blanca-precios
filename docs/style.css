@@ -102,7 +102,7 @@ select { color: var(--ink); }
 .btn:focus-visible, .chip:focus-visible, .menu a:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
 .btn-sec { background: transparent; color: var(--ink); border-color: var(--ink); }
 .btn-chico { padding: 6px 14px; font-size: .88rem; }
-.paginador { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 14px; margin: 24px 0 48px; }
+.paginador { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 14px; margin: 24px 0 64px; }
 .btn:disabled { opacity: .4; cursor: default; filter: none; }
 .btn-texto { border: none; background: none; color: var(--muted); text-decoration: underline; padding: 4px; font-weight: 500; }
 
