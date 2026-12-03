@@ -12,7 +12,7 @@
   function aplicar(tema) {
     raiz.setAttribute("data-theme", tema);
     var meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute("content", tema === "dark" ? "#14120A" : "#F5B700");
+    if (meta) meta.setAttribute("content", tema === "dark" ? "#000000" : "#111111");
     var btn = document.getElementById("btn-tema");
     if (btn) {
       btn.setAttribute("aria-label", tema === "dark" ? "Cambiar a modo claro" : "Cambiar a modo oscuro");
