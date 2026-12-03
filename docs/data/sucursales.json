@@ -1,45 +1,5 @@
 [
   {
-    "supermercado": "Carrefour",
-    "id_comercio": "10",
-    "id_bandera": "2",
-    "id_sucursal": "114",
-    "nombre": "Bahia Blanca I",
-    "direccion": "Brown 51",
-    "latitud": -38.72041,
-    "longitud": -62.267942
-  },
-  {
-    "supermercado": "VEA",
-    "id_comercio": "9",
-    "id_bandera": "1",
-    "id_sucursal": "122",
-    "nombre": "Bahia Blanca SM 122",
-    "direccion": "Capitan Maetinez 1356",
-    "latitud": -38.7301,
-    "longitud": -62.2502
-  },
-  {
-    "supermercado": "VEA",
-    "id_comercio": "9",
-    "id_bandera": "1",
-    "id_sucursal": "127",
-    "nombre": "Bahia Blanca SM 127",
-    "direccion": "CASANOVA ELISEO 472",
-    "latitud": -38.7081,
-    "longitud": -62.2686
-  },
-  {
-    "supermercado": "Changomas",
-    "id_comercio": "11",
-    "id_bandera": "5",
-    "id_sucursal": "3602",
-    "nombre": "Bahía Blanca",
-    "direccion": "SARMIENTO 4114",
-    "latitud": -38.697583,
-    "longitud": -62.243096
-  },
-  {
     "supermercado": "COOPE",
     "id_comercio": "13",
     "id_bandera": "1",
@@ -128,5 +88,45 @@
     "direccion": "Undiano 1927",
     "latitud": -38.740451875579524,
     "longitud": -62.2814696983365
+  },
+  {
+    "supermercado": "Carrefour",
+    "id_comercio": "10",
+    "id_bandera": "2",
+    "id_sucursal": "114",
+    "nombre": "Bahia Blanca I",
+    "direccion": "Brown 51",
+    "latitud": -38.72041,
+    "longitud": -62.267942
+  },
+  {
+    "supermercado": "VEA",
+    "id_comercio": "9",
+    "id_bandera": "1",
+    "id_sucursal": "122",
+    "nombre": "Bahia Blanca SM 122",
+    "direccion": "Capitan Maetinez 1356",
+    "latitud": -38.7301,
+    "longitud": -62.2502
+  },
+  {
+    "supermercado": "VEA",
+    "id_comercio": "9",
+    "id_bandera": "1",
+    "id_sucursal": "127",
+    "nombre": "Bahia Blanca SM 127",
+    "direccion": "CASANOVA ELISEO 472",
+    "latitud": -38.7081,
+    "longitud": -62.2686
+  },
+  {
+    "supermercado": "Changomas",
+    "id_comercio": "11",
+    "id_bandera": "5",
+    "id_sucursal": "3602",
+    "nombre": "Bahía Blanca",
+    "direccion": "SARMIENTO 4114",
+    "latitud": -38.697583,
+    "longitud": -62.243096
   }
 ]

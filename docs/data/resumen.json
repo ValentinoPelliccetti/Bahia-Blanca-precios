@@ -1,20 +1,20 @@
 {
-  "fecha_datos": "2026-12-02",
-  "generado_utc": "2026-12-02T23:38:32Z",
+  "fecha_datos": "2026-12-03",
+  "generado_utc": "2026-12-03T23:32:20Z",
   "fuente": "SEPA - Precios Claros (Secretaría de Comercio de la Nación), licencia CC BY 4.0",
-  "productos": 38607,
-  "productos_comparables": 7763,
+  "productos": 38657,
+  "productos_comparables": 7812,
   "cadenas": {
     "COOPE": {
-      "productos": 8621,
+      "productos": 8583,
       "sucursales": 9
     },
     "Carrefour": {
-      "productos": 7989,
+      "productos": 8177,
       "sucursales": 1
     },
     "Changomas": {
-      "productos": 28458,
+      "productos": 28483,
       "sucursales": 1
     },
     "VEA": {
@@ -22,10 +22,10 @@
       "sucursales": 2
     }
   },
-  "fecha_referencia_dia": "2026-12-01",
+  "fecha_referencia_dia": "2026-12-02",
   "fecha_referencia_semana": null,
   "descartes_por_motivo": {
-    "sin_ean_valido": 593,
+    "sin_ean_valido": 580,
     "precio_absurdo": 7
   }
 }
