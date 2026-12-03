@@ -28,8 +28,6 @@
   --pie-bg: #111111;
   --pie-text: #c9c9c9;
   --pie-strong: #ffffff;
-  --sep-paginador: 24px;   /* distancia de los botones de página a las tarjetas (arriba) y al pie (abajo): siempre iguales */
-  --aire-pie: 64px;        /* espacio general entre el contenido y el pie */
   --display: "Barlow Condensed", "Arial Narrow", Impact, sans-serif;
   --texto: "Barlow", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
 }
@@ -140,8 +138,7 @@ select { color: var(--ink); }
 
 /* ---------- secciones ---------- */
 main { min-height: 50vh; }
-main.wrap { padding-bottom: var(--aire-pie); }
-.paginador { display: flex; justify-content: center; align-items: center; flex-wrap: nowrap; gap: 14px; margin: var(--sep-paginador) 0 calc(var(--sep-paginador) - var(--aire-pie)); }
+main.wrap { padding-bottom: 64px; }
 .seccion { margin-top: 56px; }
 .seccion > h2, .vista > h2 { margin: 0 0 6px; font-size: clamp(2rem, 5vw, 2.9rem); line-height: 1; letter-spacing: .005em; font-weight: 800; }
 .vista > h2 { margin-top: 36px; }
@@ -153,9 +150,8 @@ main.wrap { padding-bottom: var(--aire-pie); }
 .grilla { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 16px; }
 .card { min-width: 0; background: var(--card); border: 2px solid var(--edge); border-top: 8px solid var(--edge-top); padding: 16px 18px 20px; display: flex; flex-direction: column; gap: 12px; }
 .card.grande { padding: 20px 22px 24px; max-width: 640px; }
-.card-cab { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
-.card-tit { flex: 1 1 0; min-width: 0; }
-.card h3 { overflow-wrap: anywhere; }
+.card-cab { display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 6px 14px; }
+.card-tit { flex: 1 1 140px; min-width: 0; }
 .card h3 { margin: 0; font-size: 1.7rem; line-height: 1; letter-spacing: .01em; font-weight: 800; }
 .card.grande h3 { font-size: 2.2rem; }
 .meta { margin: 4px 0 0; color: var(--muted); font-size: .92rem; font-weight: 600; }
@@ -168,7 +164,6 @@ main.wrap { padding-bottom: var(--aire-pie); }
 .cadena { font-family: var(--display); font-weight: 700; font-size: 1.45rem; line-height: 1.05; letter-spacing: .02em; text-transform: uppercase; min-width: 0; overflow-wrap: anywhere; }
 .precio { font-family: var(--display); font-weight: 800; font-size: 1.9rem; line-height: 1; font-variant-numeric: tabular-nums; text-align: right; letter-spacing: .005em; }
 .tag { display: inline-block; margin-left: 8px; font-family: var(--display); font-size: .82rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; padding: 2px 8px; vertical-align: 3px; white-space: nowrap; line-height: 1.2; }
-.card:not(.grande) .tag { display: table; margin: 5px 0 0; }
 .tag.barato { background: var(--barato); color: #fff; }
 .tag.caro { background: var(--caro-bg); color: #fff; }
 .barra { grid-column: 2 / 4; height: 6px; background: var(--ink); margin-top: 8px; }
@@ -184,7 +179,7 @@ main.wrap { padding-bottom: var(--aire-pie); }
 
 .pie-card { margin-top: auto; padding-top: 6px; }
 .pie-card .btn { width: 100%; }
-.ahorro { flex: 0 0 40%; max-width: 160px; font-size: .8rem; line-height: 1.25; color: var(--muted); margin: 0; font-weight: 600; text-align: right; }
+.ahorro { flex: 0 1 190px; font-size: .9rem; line-height: 1.3; color: var(--muted); margin: 0; font-weight: 600; text-align: right; }
 .ahorro strong { background: var(--barato); color: #fff; padding: 0 5px; }
 
 /* ---------- selector de producto destacado ---------- */
@@ -257,13 +252,12 @@ main.wrap { padding-bottom: var(--aire-pie); }
   .hero { padding-top: 32px; }
   .grilla { grid-template-columns: 1fr; }
   .card { padding: 14px 12px 16px; }
-  .paginador { gap: 8px; }
-  .paginador .btn { padding: 0 10px; font-size: .95rem; letter-spacing: .04em; white-space: nowrap; }
-  .paginador .meta { font-size: .8rem; text-align: center; line-height: 1.15; }
+  .ahorro { flex-basis: 100%; text-align: left; }
   .ranking li { grid-template-columns: 30px minmax(0, 1fr) auto; column-gap: 8px; padding: 10px 0; }
   .pos { width: 28px; height: 28px; }
   .cadena { font-size: 1.3rem; }
   .precio { font-size: 1.65rem; }
+  .tag { display: table; margin: 5px 0 0; }
   .card.grande { padding: 16px; }
   .busqueda .btn { padding: 0 18px; }
 }
