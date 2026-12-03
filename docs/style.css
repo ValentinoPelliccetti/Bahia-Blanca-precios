@@ -16,6 +16,7 @@
   --acc: #ffd400;
   --on-acc: #111111;
   --acc-soft: #fff3b0;
+  --barato: #178046;       /* verde: el más barato (espejo del rojo de "más caro") */
   --caro: #c8102e;
   --caro-bg: #c8102e;
   --ok: #17753f;
@@ -162,7 +163,7 @@ main.wrap { padding-bottom: 64px; }
 .cadena { font-family: var(--display); font-weight: 700; font-size: 1.45rem; line-height: 1.05; letter-spacing: .02em; text-transform: uppercase; min-width: 0; overflow-wrap: anywhere; }
 .precio { font-family: var(--display); font-weight: 800; font-size: 1.9rem; line-height: 1; font-variant-numeric: tabular-nums; text-align: right; letter-spacing: .005em; }
 .tag { display: inline-block; margin-left: 8px; font-family: var(--display); font-size: .82rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; padding: 2px 8px; vertical-align: 3px; white-space: nowrap; line-height: 1.2; }
-.tag.barato { background: #111; color: #ffd400; }
+.tag.barato { background: var(--barato); color: #fff; }
 .tag.caro { background: var(--caro-bg); color: #fff; }
 .barra { grid-column: 2 / 4; height: 6px; background: var(--ink); margin-top: 8px; }
 .caro .barra { background: var(--caro-bg); }
@@ -172,19 +173,12 @@ main.wrap { padding-bottom: 64px; }
 .var.baja { color: var(--ok); }
 .promo { color: var(--ink); font-weight: 700; }
 
-/* el más barato: fila amarilla de folleto, igual en claro y en oscuro */
-.ranking li.mejor, .ranking li.mejor.caro { background: #ffd400; color: #111; border-top-color: #ffd400; }
-.mejor .pos { background: #111; border-color: #111; color: #ffd400; }
-.mejor .barra { background: #111; }
-.mejor .sub, .mejor .promo { color: #111; }
-.mejor .var.sube { color: #8a0b1f; }
-.mejor .var.baja { color: #0a4f2e; }
-.mejor .cadena, .mejor .precio { font-size: 1.1em; }
-.ranking li + li.mejor { border-top-color: #ffd400; }
+/* el más barato: barra y cartel en verde (espejo de "el más caro", que va en rojo) */
+.mejor .barra { background: var(--barato); }
 
 .pie-card { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-top: auto; padding-top: 6px; }
 .ahorro { font-size: .95rem; color: var(--muted); margin: 0; font-weight: 600; max-width: 24ch; }
-.ahorro strong { color: var(--ink); background: var(--acc); color: #111; padding: 0 5px; }
+.ahorro strong { background: var(--barato); color: #fff; padding: 0 5px; }
 
 /* ---------- selector de producto destacado ---------- */
 .selector { margin-bottom: 18px; }
