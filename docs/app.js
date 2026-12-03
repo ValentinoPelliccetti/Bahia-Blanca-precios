@@ -206,7 +206,6 @@
   }
 
   function tarjeta(p, grande) {
-    var dif = difMaxMin(p);
     var meta = [p.marca, p.presentacion].filter(Boolean).join(" · ");
     var enCanasta = estado.canasta[p.ean];
     var ahorro = p.n_cadenas > 1
@@ -214,12 +213,11 @@
       : h("p", { class: "ahorro", text: "Solo lo encontramos en " + Object.keys(p.cadenas)[0] + "." });
     return h("article", { class: "card" + (grande ? " grande" : "") }, [
       h("div", { class: "card-cab" }, [
-        h("div", {}, [h("h3", { text: nombreDe(p) }), h("p", { class: "meta", text: meta })]),
-        dif >= 1 ? h("span", { class: "dif", title: "El más caro cuesta " + dif + "% más que el más barato", text: "+" + dif + "%" }) : null
+        h("div", { class: "card-tit" }, [h("h3", { text: nombreDe(p) }), h("p", { class: "meta", text: meta })]),
+        ahorro
       ]),
       ranking(p),
       h("div", { class: "pie-card" }, [
-        ahorro,
         h("button", { class: "btn btn-chico" + (enCanasta ? " btn-sec" : ""), type: "button", "data-agregar": p.ean,
           text: enCanasta ? "En tu canasta (" + enCanasta + ") · +1" : "Agregar a mi canasta" })
       ])
