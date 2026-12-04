@@ -159,9 +159,10 @@ main.wrap { padding-bottom: 64px; }
 .dif { flex: none; background: var(--caro-bg); color: #fff; font-family: var(--display); font-weight: 800; font-size: 1.05rem; letter-spacing: .04em; padding: 2px 9px; white-space: nowrap; }
 
 .ranking { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
-.ranking li { display: grid; grid-template-columns: 34px minmax(0, 1fr) auto; column-gap: 10px; align-items: center; padding: 10px 10px; border-top: 1px solid var(--line); }
+.ranking li { display: grid; grid-template-columns: 42px minmax(0, 1fr) auto; column-gap: 8px; align-items: center; padding: 10px 6px 10px 8px; border-top: 1px solid var(--line); }
 .ranking li:first-child { border-top: none; }
-.pos { width: 30px; height: 30px; background: transparent; border: 2px solid var(--ink); font-family: var(--display); font-size: 1.2rem; font-weight: 800; display: grid; place-items: center; align-self: center; line-height: 1; }
+.pos { width: 30px; height: 30px; background: transparent; border: 2px solid var(--ink); font-family: var(--display); font-size: 1.2rem; font-weight: 800; display: grid; place-items: center; align-self: center; justify-self: center; line-height: 1; }
+.mejor .pos { width: 42px; height: 42px; font-size: 2.25rem; }
 .cadena { font-family: var(--display); font-weight: 700; font-size: 1.45rem; line-height: 1.05; letter-spacing: .02em; text-transform: uppercase; min-width: 0; overflow-wrap: anywhere; }
 .precio { font-family: var(--display); font-weight: 800; font-size: 1.9rem; line-height: 1; font-variant-numeric: tabular-nums; text-align: right; letter-spacing: .005em; }
 .tag { display: inline-block; margin-left: 8px; font-family: var(--display); font-size: .82rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; padding: 2px 8px; vertical-align: 3px; white-space: nowrap; line-height: 1.2; }
@@ -254,8 +255,9 @@ main.wrap { padding-bottom: 64px; }
   .hero { padding-top: 32px; }
   .grilla { grid-template-columns: 1fr; }
   .card { padding: 14px 12px 16px; }
-  .ranking li { grid-template-columns: 30px minmax(0, 1fr) auto; column-gap: 8px; padding: 10px 0; }
+  .ranking li { grid-template-columns: 40px minmax(0, 1fr) auto; column-gap: 8px; padding: 10px 0; }
   .pos { width: 28px; height: 28px; }
+  .mejor .pos { width: 38px; height: 38px; font-size: 2rem; }
   .cadena { font-size: 1.3rem; }
   .precio { font-size: 1.65rem; }
   .card.grande { padding: 16px; }
